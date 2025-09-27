@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="8970ff0c-b540-43c0-94ef-2a0c38db0b84" version="1">
+  <Properties>
+    <Name>Arilasqueto and NopeCopter's Argentina</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Adds the Argentine Confederation under Juan Manuel de Rosas</Teaser>
+    <Description>Adds the Argentine Confederation under Juan Manuel de Rosas to BNW.</Description>
+    <Authors>Arilasqueto, NopeCopter</Authors>
+    <SpecialThanks>HoopThrower</SpecialThanks>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References>
+    <Mod id="ce8aa614-7ef7-4a45-a179-5329869e8d6d" minversion="0" maxversion="999" title="Enlightenment Era" />
+  </References>
+  <Blocks />
+  <Files>
+    <File md5="3F468284F6469D0506A68088C934B561" import="1">Art/argieAlpha128.dds</File>
+    <File md5="9375B2711AB6628D4F43C9F5B223C3BE" import="1">Art/argieAlpha24.dds</File>
+    <File md5="632840F92E8B380D10D08BB080B30A65" import="1">Art/argieAlpha32.dds</File>
+    <File md5="52E77846FADA8844CD5B823CB46347C8" import="1">Art/argieAlpha48.dds</File>
+    <File md5="5E2778FA8E004843236EB24AE51BA334" import="1">Art/argieAlpha64.dds</File>
+    <File md5="58C9FA0BCA454D5B3945468ACCD08548" import="1">Art/argieAtlas128.dds</File>
+    <File md5="BBC9D4FB598EE8B90EBD19DE95B7C391" import="1">Art/argieAtlas256.dds</File>
+    <File md5="3B310B97EFEE11E5498D9251AA271CFD" import="1">Art/argieAtlas32.dds</File>
+    <File md5="CD36C88CC4A82859EC873DA176A544F7" import="1">Art/argieAtlas45.dds</File>
+    <File md5="B7FF9EB748883F34AF343A43666BE018" import="1">Art/argieAtlas64.dds</File>
+    <File md5="7296E3439CEB0558AFC847298D6BE4B8" import="1">Art/argieAtlas80.dds</File>
+    <File md5="3EDAE8D79999D2B4F94EBD22E11EDC96" import="1">Art/argieMap.dds</File>
+    <File md5="298942F16B4C5F9DF553859D576F44C4" import="1">Art/escoltaAlpha128.dds</File>
+    <File md5="A14F6F965E2CF44CB9CFBC77C514F963" import="1">Art/escoltaAlpha32.dds</File>
+    <File md5="CD3560CAC96CE4F0D523417E996E66E8" import="1">Art/Models/granaderos.fxsxml</File>
+    <File md5="C9738505AB2B7A72CCFBC404CD196BC5" import="1">Art/Models/granaderos.gr2</File>
+    <File md5="C761CF680CBA68F8138560F8446E6FB2" import="1">Art/Models/granaderos_diff.dds</File>
+    <File md5="3742EC2DBF83DCC175AB42946254B553" import="1">Art/Models/granaderos_sref.dds</File>
+    <File md5="CD467121921098CDE67EF964F052CB41" import="1">Art/rosasDOM.dds</File>
+    <File md5="BCD62553DBA8260FB2FF545B32F9F9C9" import="1">Art/rosasLS.dds</File>
+    <File md5="C21D633DAE80A687AECA51DFA47CE86D" import="1">Art/Rosas_Scene.xml</File>
+    <File md5="2BDB1FB76768238C80CFB85430761E7D" import="0">Core/ASQ_Rosas_ArtDef.sql</File>
+    <File md5="BA63D495DEB37C24188453CB9B26790E" import="0">Core/ASQ_Rosas_Core.sql</File>
+    <File md5="F537EA995C570461D1E6EFD6C9119B8B" import="0">Core/ASQ_Rosas_ModSupport.sql</File>
+    <File md5="DBB4CF9B40628ED7D9F2CCAF5AB783FC" import="0">Core/ASQ_Rosas_Text.xml</File>
+    <File md5="8A57C515D5D0EFBEE7A6EDCA0071BC52" import="0">Core/MasterSupportFile.sql</File>
+    <File md5="97000BAB5EDD8DA28C89FCE66D89040F" import="0">Lua/ASQ_Argentina_Functions.lua</File>
+    <File md5="5244308719C5B41D37E35BCE6F354D41" import="1">Lua/Utilities/PlotIterators.lua</File>
+    <File md5="03249542C6D9DF0485571C8C60316DC4" import="1">Music/SanMartinPeace.mp3</File>
+    <File md5="800F973C1275439993FC9EF57D146DAC" import="1">Music/SanMartinWar.mp3</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>Core/ASQ_Rosas_Core.sql</UpdateDatabase>
+      <UpdateDatabase>Core/ASQ_Rosas_ArtDef.sql</UpdateDatabase>
+      <UpdateDatabase>Core/ASQ_Rosas_ModSupport.sql</UpdateDatabase>
+      <UpdateDatabase>Core/ASQ_Rosas_Text.xml</UpdateDatabase>
+      <UpdateDatabase>Core/MasterSupportFile.sql</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="Lua/ASQ_Argentina_Functions.lua">
+      <Name>Lua Functions</Name>
+      <Description>function deez nuts</Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 4/30/2021 1:03:02 PM -->
+<GameData>
+	<Language_en_US>
+		<!--Leader-->
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS">
+			<Text>Juan Manuel de Rosas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ASQ_ROSAS">
+			<Text>Worked farms and pastures produce +1 [ICON_CULTURE] Culture per empty Specialist slot in their city. Trade Routes to or from Puppet cities provide additional [ICON_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ASQ_ROSAS_SHORT">
+			<Text>Savage Pampas</Text>
+		</Row>
+
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_HEADING_1">
+			<Text>Overview</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_TEXT_1">
+			<Text>
+				Juan Manuel de Rosas was an Argentina politician and military officer who served as the ruler of Buenos Aires province and, briefly, the Argentine Confederation. Though born into a wealthy family, Rosas worked to build his own fame and fortune to a degree that he became one of the most powerful people in his home province. This power, combined with his work as a warlord, eventually allowed Rosas to become a dictator with an iron grip on all of Argentina. This complete control lasted through several revolts, blockades, and invasions, until finally being defeated and forced to flee the nation after an ill-fated attempt to invade Brazil.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_HEADING_2">
+			<Text>Early Life</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_TEXT_2">
+			<Text>
+				Born in Buenos Aires to a rich family, he served with the military at a young age when the British invaded during the Peninsular War before moving with his family onto a ranch. Here, he became familiar with the gauchos, who he got along with notably well. Rosas would get his first real chance to show his leadership skills when, after Rio de la Plata declared independence from Spain, the provinces aside from Buenos Aires revolted over the issue of provincial freedoms. Rosas enlisted alongside his gauchos to serve Buenos Aires, and played a key role in defending his home province from the invasions of the other provinces. After the war, Rosas was promoted to cavalry colonel, and he expanded his business to the point where he ended up one of the richest men in the province as well as a major caudillo (warlord).
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_HEADING_3">
+			<Text>Rise to Power</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_TEXT_3">
+			<Text>
+				As struggles between the unitarians (seeking a closer-knit state) and the federalists (seeking a more loose federation) continued, Rosas joined the unitarians to secure the interests of Buenos Aires. However, when the unitarians tried to give up a share of the province's revenue to other provinces as a compromise, Rosas (now general commander of the rural militias) rebelled and established federalist rule over Argentina. Now both powerful and popular, Rosas was elected governor of Buenos Aires in 1829 and effectively became a dictator. The unitarians were finished off in 1831 and Rosas's economic strategy staved off the burgeoning nation's debt, but Rosas was forced to begrudgingly accept the adoption of a constitution and eventually step down at the end of his term.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_HEADING_4">
+			<Text>Totalitarian Regime</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_TEXT_4">
+			<Text>
+				This was not the end of Rosas's rule, however - while he was off subjugating native tribes to the south in the Desert Campaign, Rosas's supporters, organized by his wife Encarnacion, overthrew the new governor of Buenos Aires and pressured the government to restore Rosas to power. A plebiscite was held to determine support for this return to power, but through election fraud, manipulation, stacking the government with supporters, and intimidation tactics, the vote had been completely rigged - Rosas won 99.9% of the vote. Upon his return from his campaign, Rosas seized total control of the government and enacted a reign of terror. He rewarded his allies while purging his opponents, burned opposition newspapers, enacted strict laws on dress and fashion, and generally built up a cult of personality throughout Buenos Aires. This was all paired with state terrorism enacted by the Mazorca, an infamous parapolice unit.[NEWLINE][NEWLINE]Despite this seizure of the government, Rosas still had many worries to take care of. The remnants of the Unitarians had allied with the Peru-Bolivian Confederation, and so he joined Chile in their war on Peru-Bolivia, leading to the state's dissolution. More pressingly, however, France blockaded the port of Buenos Aires, leading to widespread economic damage and several revolts that had to be put down. Eventually, the British intervened and convinced the French to drop their blockade, and Rosas was able to secure victory against the revolutionaries. By 1840, Rosas was secure enough in his power that he was able to tone down his state terrorism - though he technically only ruled Buenos Aires, he had effective control over all provinces of Argentina, and he had also conquered almost all of Uruguay save for Montevideo. However, the blockade of Montevideo upset the British and French, leading to another blockade, this time from both European powers at the same time. This blockade, however, also failed, as the loss in trade was too much to bear for the British and they relented after a few years.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_HEADING_5">
+			<Text>Defeat and Exile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_TEXT_5">
+			<Text>
+				By 1848, Rosas effectively ruled over the entire federation of provinces, and the next year he was formally declared the ruler of the Argentine Confederation. However, many still opposed Rosas, and he grew more secluded and fearful. In 1851, with Brazil providing support to Uruguay and a rebel caudillo named Justo José de Urquiza, Rosas was goaded into declaring war on his northern neighbor. But this was a trap - the forces in Uruguay quickly surrendered to Urquiza, and with no hope of defeating Brazil even if the revolt was put down, Rosas was forced to gamble on a decisive battle in Casteros that he decisively lost. Rosas was forced to flee the nation aboard a British cargo ship. In Great Britain, Rosas was treated as a guest of honor, but his cult of personality vanished overnight as the government turned against him and sentenced him to death. Rosas lived out his final few years as a farmer in England, apparently enjoying his new life, before dying of pneumonia in 1877.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_LIVED">
+			<Text>1793 - 1877</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_NAME">
+			<Text>Rosas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ROSAS_SUBTITLE">
+			<Text>President of the Argentine Confederation</Text>
+		</Row>
+
+		<!--Civilization-->
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA">
+			<Text>Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SHORT">
+			<Text>Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_ADJ">
+			<Text>Argentine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_DOM">
+			<Text>
+				Hail, Juan Manuel de Rosas, unifier of Argentina! From a young age, your leadership skills and unending charisma were apparent, as you lived among the gauchos despite your rich upbringing and fought for your province in its time of need. From there, you climbed to the top of the social hierarchy, seized control of not only your province but all of Rio de la Plata, and rebuilt it in your image. Even the mightiest of the world's empires could not touch you as you enacted a reign of terror across your nation. Though your reign ended in defeat, abandonment, and exile, at your height nobody could hope to challenge you, try as they might.
+				[NEWLINE]
+				Mighty Rosas, here is another chance to seize the day and shape the world in your image. Can you make your rivals bow before you? Can you bring your people together as one, whether they like it or not? Can you build a civilization that will stand the test of time?
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ARGENTINA_HEADING_1">
+			<Text>Briefing</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ARGENTINA_TEXT_1">
+			<Text>
+				The earliest recorded human presence in modern-day Argentina dates back to the Paleolithic period. The Inca Empire expanded to the northwest of the country in Pre-Columbian times. The country has its roots in Spanish colonization of the region during the 16th century.] Argentina rose as the successor state of the Viceroyalty of the Río de la Plata, a Spanish overseas viceroyalty founded in 1776. The declaration and fight for independence (1810–1818) was followed by an extended civil war that lasted until 1861, culminating in the country's reorganization as a federation. The country thereafter enjoyed relative peace and stability, with several waves of European immigration, mainly Italians and Spaniards, radically reshaping its cultural and demographic outlook; over 60% of the population has full or partial Italian ancestry, and Argentine culture has significant connections to Italian culture. [NEWLINE][NEWLINE]The almost-unparalleled increase in prosperity led to Argentina becoming the seventh-wealthiest nation in the world by the early 20th century. In 1896, Argentina's GDP per capita surpassed that of the United States] and was consistently in the top ten before at least 1920. Currently, it is ranked 71st in the world. Following the Great Depression in the 1930s, Argentina descended into political instability and economic decline that pushed it back into underdevelopment, although it remained among the fifteen richest countries for several decades. Following the death of President Juan Perón in 1974, his widow and vice president, Isabel Perón, ascended to the presidency, before being overthrown in 1976. The following military junta, which was supported by the United States, persecuted and murdered thousands of political critics, activists, and leftists in the Dirty War, a period of state terrorism and civil unrest that lasted until the election of Raúl Alfonsín as president in 1983. [NEWLINE][NEWLINE]Argentina is a regional power, and retains its historic status as a middle power in international affairs. Argentina is a developing country that ranks 46th in the Human Development Index, the second-highest in Latin America after Chile. It maintains the second-largest economy in South America, and is a member of G-15 and G20. Argentina is also a founding member of the United Nations, World Bank, World Trade Organization, Mercosur, Community of Latin American and Caribbean States and the Organization of Ibero-American States. Since January 2022 Argentina is an OECD candidate country.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ARGENTINA_HEADING_2">
+			<Text>The Consolidation of Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_ASQ_ARGENTINA_TEXT_2">
+			<Text>
+				The presidency of Bartolomé Mitre saw an economic improvement in Argentina, with agricultural modernization, foreign investment, new railroads and ports and a wave of immigration from Europe. Mitre also stabilized the political system by commanding federal interventions that defeated the personal armies of caudillos Chacho Peñaloza and Juan Sáa. Argentina joined Uruguay and Brazil against Paraguay in the War of the Triple Alliance, which ended during Sarmiento's rule with the defeat of Paraguay and the annexation of part of its territory by Argentina. [NEWLINE][NEWLINE]Despite victory in the war, Mitre's popularity declined severely because a broad section of the Argentine population was opposed to the war due to the alliance with Brazil (Argentina's historic rival) that took place during the war, and the betrayal of Paraguay (which had been until then one of the country's most important economic allies). One of the major hallmarks of Mitre's presidency was the "Law of Compromise", in which Buenos Aires joined the Argentine Republic and allowed the government to use the City of Buenos Aires as the center of government, but without federalizing the city and by reserving the right of the province of Buenos Aires to secede from the nation if conflict arose. [NEWLINE][NEWLINE]In 1868 Mitre was succeeded by Domingo Faustino Sarmiento, who promoted public education, culture, telegraphs; as well as the modernization of the Army and the Navy. Sarmiento managed to defeat the last known caudillos and also dealt with the fallout of the Triple Alliance War, which included a decrease in national production due to the death of thousands of soldiers and an outbreak of diseases, such as cholera and yellow fever, brought by returning soldiers. [NEWLINE][NEWLINE]In 1874 Nicolás Avellaneda became president and ran into trouble when he had to deal with the economic depression left by the Panic of 1873. Most of these economic issues were solved when new land was opened for development after the expansion of national territory through the Conquest of the Desert, led by his war minister Julio Argentino Roca. This military campaign took most of the territories under the control of natives, and reduced their population. [NEWLINE][NEWLINE]In 1880 a trade conflict caused turmoil in Buenos Aires, which led governor Carlos Tejedor to declare secession from the republic. Avellaneda denied them this right, breaking the Law of Compromise, and proceeded to send army troops led by Roca to take over the province. Tejedor's secession efforts were defeated and Buenos Aires joined the republic definitively, federalizing the city of Buenos Aires and handing it over to the government as the nation's capital city.
+			</Text>
+		</Row>
+
+		<!--Spies-->
+
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_0">
+			<Text>Julián</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_1">
+			<Text>Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_2">
+			<Text>Felipe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_3">
+			<Text>Nicolás</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_4">
+			<Text>Agustín</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_5">
+			<Text>Lucio</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_6">
+			<Text>Mariano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_7">
+			<Text>González</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_8">
+			<Text>María</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_SPY_9">
+			<Text>Ciriaco</Text>
+		</Row>
+		
+		<!--Cities-->
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_1">
+			<Text>Buenos Aires</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_2">
+			<Text>Paraná</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_3">
+			<Text>Rosario</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_4">
+			<Text>Córdoba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_5">
+			<Text>Salta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_6">
+			<Text>Mendoza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_7">
+			<Text>Santa Fe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_8">
+			<Text>La Rioja</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_9">
+			<Text>Santiago del Estero</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_10">
+			<Text>Corrientes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_11">
+			<Text>Pilar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_12">
+			<Text>Catamarca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_13">
+			<Text>Jujuy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_14">
+			<Text>Salto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_15">
+			<Text>Concepción</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_16">
+			<Text>San Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_17">
+			<Text>San Luis</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_18">
+			<Text>San Borja</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_19">
+			<Text>Yapeyú</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_20">
+			<Text>Carmen de Patagones</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_21">
+			<Text>Santa Catalina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_22">
+			<Text>San Nicolás</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_23">
+			<Text>Mercedes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_24">
+			<Text>Luján</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_25">
+			<Text>Carmen</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_26">
+			<Text>Zarate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_27">
+			<Text>San Lorenzo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_28">
+			<Text>Loreto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_29">
+			<Text>Río Hondo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILIZATION_ASQ_ARGENTINA_CITY_30">
+			<Text>San Francisco</Text>
+		</Row>
+
+		<!--Unit-->
+		<Row Tag="TXT_KEY_UNIT_ASQ_ESCOLTA">
+			<Text>Escolta Libertad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ASQ_ESCOLTA_HELP">
+			<Text>Replaces the Cavalry (Cuirassier with EE). Stronger the more Puppet Cities are in the Empire. Doesn't suffer Penalties from [ICON_HAPPINESS_3] Unhappiness.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ASQ_ESCOLTA_STRATEGY">
+			<Text>The Escolta Libertad is the Unique Unit of Argentina. The Escolta Libertad is a powerful mounted unit for a growing empire, not only gaining Combat Strength for every puppet city in your empire but also ignoring the standard Combat Strength penalty from Unhappiness. Use the Escolta Libertad to continue to field a powerful military force even as your empire undergoes some growing pains, crushing rivals and fighting off anybody unhappy with your warmongering!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ASQ_ESCOLTA_PEDIA">
+			<Text>The Regiment "Escolta Libertad" was Rosas's personal bodyguard. Although Rosas already had a bodyguard during the 1820s, that one was suppressed in 1834. In 1837 the Escolta Libertad was recreated in two separate cavalry companies. One personal bodyguard quartered in Buenos Aires itself, and a second company for his military campaigns, usually quartered in Santos Lugares. They were armed with sabres, lances, bolas and carbines, while armored in cuirasses made of either steel or, if conditions didn't allow, leather. Wearing a uniform marrying the style of heavy cavalry units of the period with traditional gaucho warfare, they were very representative of Rosas government itself, trying to balance an outside looking Buenos Aires with a very proud and traditional Argentine interior.</Text>
+		</Row>
+		<!--Building-->
+		<Row Tag="TXT_KEY_BUILDING_ASQ_MAZORCA">
+			<Text>Mazorca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ASQ_MAZORCA_HELP">
+			<Text>Replaces the Constabulary. Triggers a WLTKD in city whenever a Social Policy branch is completed. If you have a [ICON_SPY] Spy stationed in a city, a percentage of [ICON_FOOD] Food yield in the city is converted into [ICON_PRODUCTION] Production.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ASQ_MAZORCA_STRATEGY">
+			<Text>The Mazorca is the Unique Building of Argentina, replacing the Constabulary. When a Spy is stationed in a city with a Mazorca, a small portion of its Food generation is converted directly into Production, instead. Furthermore, whenever a Social Policy tree is completed, the Mazorca starts a We Love the King Day in its city! Use the Mazorca to keep construction going when times get tough, and to keep populations down in a slightly more productive manner.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ASQ_MAZORCA_PEDIA">
+			<Text>The Mazorca were an armed parapolice unit of the Sociedad Popular Restauradora political organization. The Sociedad Popular Restauradora and the Mazorca were creations of Rosas, who retained tight control over both. They were named after the ear of corn. From 1839 the Mazorca increased its activities that became more violent. They implemented terror tactics, including neighborhood sweeps in which houses would be searched and occupants intimidated. Others who fell into their power were arrested, tortured and killed. Killings were generally by shooting, lance-thrusting or throat-slitting. Many were castrated, or had their beards scalped or their tongues cut out. Modern estimates report around 2,000 people were killed from 1829 until 1852. After the Battle of Caseros in 1852 which ended the Rosas regime, many of the members of the Mazorca were prosecuted during 1853. To exempt them from guilt, their defense attorney Marcelino Ugarte held Rosas responsible for all his actions, alleging that in those days no one could refuse to obey, establishing a precedent for the doctrine of due obedience. They would frequently meet in Pulperias.</Text>
+		</Row>
+		<!--Dummies-->
+		<Row Tag="TXT_KEY_ASQ_ARGENTINA_SPY_MARKER">
+			<Text>Spy Marker</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ASQ_ARGENTINA_SPY_MARKER_HELP">
+			<Text>You have a Spy in this city!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ASQ_ARGENTINA_EMPTY_SPECIALIST_DUMMY">
+			<Text>Empty Specialist Marker</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ASQ_ARGENTINA_EMPTY_SPECIALIST_DUMMY_HELP">
+			<Text>There is an empty Specialist Slot in this city!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ASQ_ARGENTINA_CULTURE_DUMMY">
+			<Text>Culture Dummy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ASQ_ARGENTINA_CULTURE_DUMMY_HELP">
+			<Text>Bonus Culture for empty Specialist slots per Farm or Pasture.</Text>
+		</Row>
+		<!--Help-->
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_FIRSTGREETING_1">
+			<Text>Hm? Who might you be? Actually, don't answer that, I don't really care. I welcome you to beautiful Buenos Aires, of which I am its mighty defender. You'd best remember that.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_DEFEATED_1">
+			<Text>You wretch! What have you done? My glorious nation, in runs! I won't forget this.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_DOW_GENERIC_1">
+			<Text>Your existence has become a threat to my glorious federation, and now it is time for you to die.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_ATTACKED_HOSTILE">
+			<Text>Fool! What do you take me for? I'll run you to the ends of the earth!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_DEC_FRIENDSHIP_1">
+			<Text>You seem like you have the drive and ambition of a proper leader - a rarity, really. Tell me, don't you think it would be worthwhile to make a public Declaration of Friendship?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_DENOUNCE_1">
+			<Text>I'm sick of hearing about you. Leave to rot somewhere else, or I will make it happen myself.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_DENOUNCE_FRIEND_1">
+			<Text>I thought you would be useful as an underling, or something... but I guess not.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ROSAS_RESPONSE_TO_BEING_DENOUNCED_1">
+			<Text>You won't get away with this, peon. You'll eat your words - and a blade - soon enough.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ARGENTINA_INFLUENTIAL_ON_AI_1">
+			<Text>Our people are eating your charqui and wearing red coats. I worry the rest of the world will also succumb to the influence of your culture.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ASQ_ARGENTINA_INFLUENTIAL_ON_HUMAN_1">
+			<Text>I see your people are wearing red coats. So, they do have a sense of fashion after all.</Text>
+		</Row>
+
+	</Language_en_US>
+</GameData>
